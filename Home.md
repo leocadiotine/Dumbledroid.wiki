@@ -1,1 +1,1 @@
-Welcome to the Dumbledroid wiki!
+Welcome to the Dumbledroid wiki! [Go to the Pages section](https://github.com/leocadiotine/Dumbledroid/wiki/_pages) to read interesting stuff.
