@@ -1,7 +1,7 @@
 Dumbledroid supports JSON and XML arrays. This page will guide you how to use this feature.
 
 ##How it works
-When a field is declared as a `List`, Dumbledroid will understand that it corresponds to an array. And since `<List>` is a generic type, Dumbledroid will use the type between the `<>` to find out the type of the array.
+When a field is declared as a `List`, Dumbledroid will understand that it corresponds to an array. And since `List<>` is a generic type, Dumbledroid will use the type between the `<>` to find out the type of the array.
 
 Dumbledroid supports JSON and XML arrays, of primitive types or [complex objects](https://github.com/leocadiotine/Dumbledroid/wiki/Nested-objects).
 
