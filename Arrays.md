@@ -43,7 +43,7 @@ If you JSON contains an array of complex objects like this:
                 "number": 200,
                 "description": "OK"
             },
-            
+            {
                 "number": 201,
                 "description": "Created"
             },
